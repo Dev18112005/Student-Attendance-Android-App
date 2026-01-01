@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788207664042",
+    "project_id": "studentattendanceapp-68425",
+    "storage_bucket": "studentattendanceapp-68425.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788207664042:android:ad5d7d47f069d83f8649d3",
+        "android_client_info": {
+          "package_name": "com.example.studentattendanceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8QGay4FODtwC2I5oWguotPzrmMD-Qpqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

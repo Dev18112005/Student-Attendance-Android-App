@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp"
+    android:weightSum="3">
+
+    <TextView
+        android:id="@+id/recordStudentNameTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textSize="16sp"
+        android:text="Student Name Placeholder" />
+
+    <TextView
+        android:id="@+id/recordStudentIdTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:textSize="16sp"
+        android:text="Student ID Placeholder" />
+
+    <TextView
+        android:id="@+id/recordStatusTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="16sp"
+        android:text="Status Placeholder"
+        android:gravity="center"/>
+</LinearLayout>
